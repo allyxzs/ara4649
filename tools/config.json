@@ -1,0 +1,33 @@
+{
+ "n": 4649,
+ "name": "Home Drones Curator",
+ "function": "home drones curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffb86c",
+ "layout": "orbit",
+ "port": 46490,
+ "defaults": [
+  48.0,
+  12.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  36.0,
+  3.6,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (drone builds)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"30\" cy=\"30\" r=\"14\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"5\"/><circle cx=\"90\" cy=\"30\" r=\"14\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"5\"/><circle cx=\"30\" cy=\"90\" r=\"14\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"5\"/><circle cx=\"90\" cy=\"90\" r=\"14\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"5\"/><path d=\"M40 40 L80 80 M80 40 L40 80\" stroke=\"#ffb86c\" stroke-width=\"5\"/><rect x=\"50\" y=\"50\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#ffb86c\"/></svg>"
+}
